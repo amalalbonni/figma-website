@@ -1,0 +1,241 @@
+
+.certifications-section {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.certifications-container {
+  width: 1643px;
+  margin-left: auto;
+  margin-right: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+
+  box-sizing: border-box;
+}
+
+.certifications-title {
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  font-family: "Co Text", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 120%;
+  color: #FFD400;
+}
+
+.certifications-cards {
+  width: 100%;
+  height: 194.03px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.certification-card-wrapper {
+  width: 462.63px;
+  height: 194.03px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.certification-card {
+  width: 405px;
+  height: 170px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+  padding: 16px;
+  box-sizing: border-box;
+  background: #474B55;
+  border-bottom: 1px solid #CBC2BA;
+}
+
+.certification-icon-container {
+  width: 103.57px;
+  height: 125.14px;
+  padding: 34.57px 17.28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.certification-icon {
+  width: 68.99px;
+  height: 55.99px;
+  object-fit: contain;
+}
+
+.certification-text-container {
+  width: 237.43px;
+  height: 69px;
+  display: flex;
+  flex-direction: column;
+  gap: 17.28px;
+  flex-shrink: 0;
+}
+
+.certification-text {
+  width: 100%;
+  height: 69px;
+  margin: 0;
+  font-family: "Co Text", sans-serif;
+  font-size: 19.45px;
+  font-weight: 300;
+  font-style: light;
+  line-height: 120%;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+.certification-text strong {
+  font-weight: 300;
+}
+
+/* LAPTOP */
+@media (min-width: 769px) and (max-width: 1440px) {
+   .certifications-container {
+    width: 85.57%;
+    max-width: 1169px;
+    margin-left: 7.34%;
+    margin-right: 0;
+    gap: 51.2px;
+  }
+   .certifications-section {
+    margin-top: 51.2px;
+  }
+
+  .certifications-title {
+    height: 34.2px;
+    font-size: 22.8px;
+  }
+
+  .certifications-cards {
+    height: 138px;
+  }
+
+  .certification-card-wrapper {
+    width: 32%;
+    height: 138px;
+  }
+
+  .certification-card {
+    width: 87.5%;
+    height: 121px;
+    gap: 22.8px;
+    padding: 11.4px;
+  }
+
+  .certification-icon-container {
+    width: 73.7px;
+    height: 89px;
+    padding: 24.6px 12.29px;
+  }
+
+  .certification-icon {
+    width: 49.1px;
+    height: 39.8px;
+  }
+
+  .certification-text-container {
+    width: 168.9px;
+    height: 49.1px;
+    gap: 12.29px;
+  }
+
+  .certification-text {
+    height: 49.1px;
+    font-size: 13.84px;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .certification-card {
+    transition: transform 0.6s ease, gap 0.6s ease;
+  }
+
+  .certification-text {
+    transition: font-size 0.6s ease;
+  }
+
+  .certification-card:hover {
+    transform: scale(1.08);
+    gap: 48px;
+  }
+
+  .certification-card:hover .certification-text {
+    font-size: 11px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+ .certifications-container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 24px;
+  }
+    .certifications-section {
+    margin-top: 40px;
+  }
+
+  .certifications-title {
+    width: 100%;
+    height: auto;
+    font-size: 22px;
+    line-height: 120%;
+  }
+
+  .certifications-cards {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .certification-card-wrapper {
+    width: 100%;
+    height: auto;
+  }
+
+  .certification-card {
+    width: 100%;
+    height: 130px;
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .certification-icon-container {
+    width: 65px;
+    height: 90px;
+    padding: 12px 8px;
+  }
+
+  .certification-icon {
+    width: 49px;
+    height: 55px;
+  }
+
+  .certification-text-container {
+    width: auto;
+    height: auto;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .certification-text {
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    line-height: 130%;
+  }
+}

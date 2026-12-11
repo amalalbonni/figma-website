@@ -1,0 +1,101 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+body {
+  font-family: "Co Text", sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+@font-face {
+  font-family: "Co Text";
+  src: url("/fonts/Co Text.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Co Text";
+  src: url("/fonts/Co Text Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Co Text";
+  src: url("/fonts/Co Text Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.page-canvas {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+.overview-background {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 112px;
+  overflow: visible;
+}
+
+.overview-mountain {
+  position: absolute;
+  width: 2800px;
+  height: 1808.72px;
+
+ 
+  left: -440px;
+
+
+ top: 1251.65px;
+
+angle: 0 deg;
+
+
+  opacity: 1;
+  z-index: 0;
+  pointer-events: none;
+}
+@media (min-width: 769px) and (max-width: 1440px) {
+  .overview-background {
+  gap: 0 !important;
+}
+
+.main-content-frame {
+  margin-top: 110px !important;
+}
+}
+@media (min-width: 769px) and (max-width: 1440px) {
+
+  .overview-background {
+    gap: 0 !important;
+  }
+ .overview-mountain {
+  width: 2044px;
+  height: 1290px;
+  left: -313px;
+  top:140px;
+}
+  .overview-section {
+    min-height: 74px !important;
+    padding-bottom: 0;
+  }
+
+  .main-content-frame {
+    margin-top: 110px !important;
+  }
+
+}
